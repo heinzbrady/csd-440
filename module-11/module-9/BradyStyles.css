@@ -1,0 +1,102 @@
+/*
+Name: Brady Heinz
+Course: CSD-440
+Assignment: Module 9.2 / Module 11.3 Review
+Date: 12/20/2026
+Description: Provides consistent styling for the baseball database pages.
+*/
+
+/* General page layout */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f5;
+    color: #222;
+    margin: 30px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+/* Headings and navigation */
+
+h1,
+h2 {
+    color: #80152d;
+}
+
+a {
+    color: #80152d;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Form elements */
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input,
+select,
+button {
+    padding: 8px;
+    margin: 4px 0 12px;
+    font: inherit;
+}
+
+button {
+    background: #80152d;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #601022;
+}
+
+/* Player statistics tables */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #80152d;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+/* Status messages */
+
+.error {
+    color: #a00000;
+}
+
+.success {
+    color: #176b32;
+}
